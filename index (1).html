@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جمال | البورتفوليو</title>
+<meta name="description" content="موقع جمال: طالب في تانية ثانوي بيحب البرمجة وعربيات BMW">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--sky:#5BB8FF;--navy:#2F63E0;--red:#F0303C;--bg:#071a42;--sf:rgba(8,24,62,.78);--ink:#EAF1FF;--mu:#A9BCDD;--ln:rgba(120,160,230,.28);--ac:#7CC4FF;color-scheme:dark;font-family:Cairo,Tajawal,"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{background:linear-gradient(165deg,#06183c 0%,#0b3a8c 55%,#0a2d73 100%) fixed;color:var(--ink);line-height:1.8;font-size:17px;transition:background .3s,color .3s}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+.card{backdrop-filter:blur(6px)}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.r1{stroke:var(--sky)}.r2{stroke:var(--navy)}.r3{stroke:var(--red)}
+header{position:sticky;top:0;z-index:9;background:rgba(6,24,60,.8);border-bottom:1px solid var(--ln);backdrop-filter:blur(10px)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding-block:10px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;text-decoration:none;color:inherit;margin-inline-end:auto}
+nav{display:flex;gap:4px;overflow-x:auto;order:3;width:100%}
+nav a{padding:2px 12px;border-radius:99px;text-decoration:none;color:var(--mu);white-space:nowrap;font-weight:700;font-size:15px}
+nav a:hover{color:var(--ink);background:var(--sf)}
+@media(min-width:800px){nav{order:0;width:auto}}
+.hero{display:grid;gap:30px;align-items:center;padding:44px 0 70px}
+@media(min-width:860px){.hero{grid-template-columns:1.1fr .9fr;padding:80px 0 100px}}
+h1{font-size:clamp(88px,24vw,200px);line-height:1.05;font-weight:900}
+.bars{display:flex;flex-direction:column;gap:6px;margin:8px 0 24px}
+.bars i{display:block;height:9px;border-radius:2px;transform:skewX(-20deg);transform-origin:right;animation:draw 1s cubic-bezier(.2,.8,.2,1) both}
+.bars i:nth-child(1){width:64%;background:var(--sky)}
+.bars i:nth-child(2){width:82%;background:var(--navy);animation-delay:.15s}
+.bars i:nth-child(3){width:46%;background:var(--red);animation-delay:.3s}
+.bars.s i{animation:none;height:7px}
+@keyframes draw{from{transform:skewX(-20deg) scaleX(0)}}
+.lead{font-size:clamp(19px,2.4vw,24px);max-width:28em;color:var(--mu);margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:11px 24px;border-radius:99px;font:inherit;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn svg{width:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn.r{background:var(--red);color:#fff}.btn.r:hover{box-shadow:0 10px 22px -8px var(--red)}
+.btn.o{border-color:var(--ln);color:var(--ink);background:none}.btn.o:hover{border-color:var(--sky)}
+.gauge{width:100%;max-width:400px;margin:auto;text-align:center}
+.gauge svg{width:100%;height:auto;display:block;margin-bottom:12px}
+.gauge .ring{fill:none;stroke-width:5}
+section{padding:64px 0}
+h2{font-size:clamp(30px,5vw,44px);font-weight:900;display:flex;align-items:center;gap:14px;margin-bottom:28px;line-height:1.3}
+h2:before{content:"";width:30px;height:24px;transform:skewX(-20deg);background:linear-gradient(to left,var(--sky) 0 33%,var(--navy) 33% 66%,var(--red) 66%)}
+h3{font-size:22px;font-weight:900;margin-bottom:6px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:24px;transition:transform .15s ease-out,border-color .2s,box-shadow .2s}
+.card:hover{border-color:var(--sky);box-shadow:0 18px 40px -24px var(--sky)}
+.card p{color:var(--mu)}
+.two{display:grid;gap:20px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.about p{font-size:19px;max-width:34em}
+dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--ln)}
+dl div:last-child{border:0}dt{color:var(--mu)}dd{font-weight:800}
+pre{direction:ltr;text-align:left;background:#0A1426;color:#cfe3ff;border-radius:12px;padding:14px;font-size:14px;line-height:1.6;overflow-x:auto;margin-top:16px}
+pre b{color:#ff7b86;font-weight:400}pre i{color:#7cc4ff;font-style:normal}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips b{padding:0 12px;border-radius:8px;background:var(--bg);border:1px solid var(--ln);font-size:14px}
+.skills{max-width:720px}
+.skill{margin-bottom:22px}
+.sk{display:flex;justify-content:space-between;font-weight:800;margin-bottom:6px}
+.sk em{font-style:normal;color:var(--mu)}
+.bar{height:14px;border-radius:99px;background:var(--sf);border:1px solid var(--ln);overflow:hidden}
+.bar i{display:block;height:100%;width:calc(var(--l)*1%);border-radius:99px;background:linear-gradient(to left,var(--sky) 0 34%,var(--navy) 34% 67%,var(--red) 67%);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.js .bar i{width:0}
+.js .skill.on .bar i{width:calc(var(--l)*1%)}
+.note{color:var(--mu)}
+.contact{background:#0A1630;color:#fff;border-radius:28px;padding:44px 22px;text-align:center}
+.contact h2{justify-content:center}
+.contact p{color:#b8c8e6;margin-bottom:26px}
+.contact .btns{justify-content:center}
+.btn.s{background:#5BB8FF;color:#06142e}.btn.w{border-color:#4a6194;color:#fff}.btn.w:hover{border-color:#5BB8FF}
+footer{padding:30px 0 40px;text-align:center;color:var(--mu);border-top:1px solid var(--ln);margin-top:64px}
+footer .bars{align-items:center;margin:0 auto 14px;width:90px}
+footer .bars i{width:100%!important;height:5px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header><div class="wrap">
+  <a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke-width="3" aria-hidden="true"><circle class="r1" cx="17" cy="17" r="15"/><circle class="r2" cx="17" cy="17" r="10"/><circle class="r3" cx="17" cy="17" r="5"/></svg>جمال</a>
+  <nav aria-label="أقسام الموقع"><a href="#about">عني</a><a href="#interests">اهتماماتي</a><a href="#skills">مهاراتي</a><a href="#contact">تواصل معايا</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>جمال</h1>
+    <div class="bars" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="lead">طالب في تانية ثانوي، بكتب كود وبحب عربيات BMW. هنا هتلاقي اللي بتعلمه واللي بيشدني.</p>
+    <div class="btns"><a class="btn r" href="#interests">شوف اهتماماتي</a><a class="btn o" href="#contact">تواصل معايا</a></div>
+  </div>
+  <div class="gauge">
+    <svg viewBox="0 0 300 300" role="img" aria-label="عداد لفات موتور">
+      <circle class="ring r1" cx="150" cy="150" r="146"/><circle class="ring r2" cx="150" cy="150" r="139"/><circle class="ring r3" cx="150" cy="150" r="132"/>
+      <circle cx="150" cy="150" r="127" fill="#0A1426"/>
+      <g id="tk"></g>
+      <g id="nd"><path d="M146 152L150 48L154 152Z" fill="#F0303C"/><path d="M146 152L144 176H156L154 152Z" fill="#F0303C"/></g>
+      <circle cx="150" cy="150" r="12" fill="#17233f" stroke="#5BB8FF" stroke-width="2"/>
+      <text id="rp" x="150" y="214" text-anchor="middle" fill="#fff" font-size="26" font-weight="900"></text>
+      <text x="150" y="234" text-anchor="middle" fill="#8fa5cc" font-size="12">لفة / دقيقة</text>
+    </svg>
+    <button class="btn o" id="rev">دوّس بنزين</button>
+  </div>
+</div>
+
+<section id="about"><div class="wrap">
+  <h2>عني</h2>
+  <div class="two about">
+    <!-- ✏️ عدّل الكلام ده بكلامك -->
+    <p>أنا جمال، طالب في تانية ثانوي. بحب البرمجة من ساعة ما عرفت إن أي موقع بشوفه على الشاشة حد كتبه سطر سطر. وبحب عربيات BMW لأن فيها نفس الفكرة: تفاصيل صغيرة متظبوطة بتطلّع حاجة سريعة وحلوة.</p>
+    <div class="card" data-tilt><dl>
+      <div><dt>الصف</dt><dd>تانية ثانوي</dd></div>
+      <div><dt>بتعلم دلوقتي</dt><dd>تطوير المواقع</dd></div>
+      <div><dt>بحب</dt><dd>البرمجة وBMW</dd></div>
+    </dl></div>
+  </div>
+</div></section>
+
+<section id="interests"><div class="wrap">
+  <h2>اهتماماتي</h2>
+  <div class="two">
+    <article class="card" data-tilt>
+      <h3>البرمجة</h3>
+      <p>بحب أحوّل الفكرة اللي في دماغي لحاجة تتفتح على الموبايل. بدأت بـ HTML وCSS، وبتعلم جافاسكريبت علشان الصفحة تتحرك وتتفاعل.</p>
+      <pre><b>const</b> gamal = {
+  loves: [<i>"code"</i>, <i>"BMW"</i>],
+  learning: <i>"JavaScript"</i>
+};</pre>
+    </article>
+    <article class="card" data-tilt>
+      <div class="bars s" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h3>عربيات BMW</h3>
+      <p>بحب شكلها وصوت موتورها، وبتابع سلسلة الـ M بالذات. كل تفصيلة فيها متحسوبة، زي الكود النضيف بالظبط.</p>
+      <div class="chips"><b>سلسلة M</b><b>تصميم رياضي</b><b>موتور 6 سلندر</b></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>مهاراتي</h2>
+  <div class="skills">
+    <div class="skill" data-l="70"><div class="sk"><span>HTML</span><em>٧٠٪</em></div><div class="bar" role="progressbar" aria-label="HTML" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><i style="--l:70"></i></div></div>
+    <div class="skill" data-l="55"><div class="sk"><span>CSS</span><em>٥٥٪</em></div><div class="bar" role="progressbar" aria-label="CSS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55"><i style="--l:55"></i></div></div>
+    <div class="skill" data-l="35"><div class="sk"><span>JavaScript</span><em>٣٥٪</em></div><div class="bar" role="progressbar" aria-label="JavaScript" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35"><i style="--l:35"></i></div></div>
+    <p class="note">لسه في أول الطريق، وبتعلم حاجة جديدة كل أسبوع.</p>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+  <h2>تواصل معايا</h2>
+  <p>ابعتلي على واتساب أو تابعني على انستجرام.</p>
+  <div class="btns">
+    <!-- رقم الواتساب: +20 12 06243690 -->
+    <a class="btn s" href="https://wa.me/201206243690" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></svg>واتساب</a>
+    <!-- ✏️ حط رابط انستجرام بدل # مثال: https://instagram.com/اسم_الحساب -->
+    <a class="btn w" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>انستجرام</a>
+  </div>
+</div></div></section>
+</main>
+
+<footer>
+  <div class="bars" aria-hidden="true"><i></i><i></i><i></i></div>
+  تصميم <bdi>Ahmed Web Dev</bdi>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s),ar=n=>n.toLocaleString('ar-EG'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// gauge
+const P=(v,r)=>{const a=(-135+v*33.75)*Math.PI/180;return[150+r*Math.sin(a),150-r*Math.cos(a)]};
+let h='';
+for(let v=0;v<=8;v+=.5){const M=v%1==0,[x1,y1]=P(v,120),[x2,y2]=P(v,M?106:112);
+h+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${v>=6.5?'#F0303C':'#cfe0ff'}" stroke-width="${M?3:1.5}"/>`;
+if(M){const[x,y]=P(v,90);h+=`<text x="${x}" y="${y+6}" text-anchor="middle" fill="#fff" font-size="17" font-weight="800">${ar(v)}</text>`}}
+$('#tk').innerHTML=h;
+let cur=0,raf;
+const set=v=>{cur=v;$('#nd').setAttribute('transform',`rotate(${-135+v*33.75} 150 150)`);$('#rp').textContent=ar(Math.round(v*20)*50)};
+const go=(to,ms,cb)=>{cancelAnimationFrame(raf);const f=cur,t0=performance.now();const s=t=>{const p=Math.min((t-t0)/ms,1);set(f+(to-f)*(1-Math.pow(1-p,3)));p<1?raf=requestAnimationFrame(s):cb&&cb()};s(t0)};
+set(0);
+if(calm)set(1.1);else setTimeout(()=>go(7,1300,()=>setTimeout(()=>go(1.1,1800),200)),500);
+$('#rev').onclick=()=>go(7.5,500,()=>go(1.1,1400));
+// animated background
+(function(){const cv=$('#bg'),x=cv.getContext('2d'),C=['#5BB8FF','#2F63E0','#F0303C'],T=['ring','stripe','</>','{ }','M','ring','stripe'],D=Math.min(devicePixelRatio||1,2),m={x:-999,y:-999};let W,H,ps=[],pop=0;
+const size=()=>{W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;x.setTransform(D,0,0,D,0,0);ps=[];for(let i=0,n=Math.round(Math.min(46,W*H/24000));i<n;i++)ps.push({x:Math.random()*W,y:Math.random()*H,bx:(Math.random()-.5)*.35,by:(Math.random()-.5)*.35-.08,vx:0,vy:0,s:14+Math.random()*28,t:T[i%7],c:i%3,a:Math.random()*6,va:(Math.random()-.5)*.012,o:.18+Math.random()*.25,h:0})};
+function draw(p,py){x.save();x.translate(p.x,py);x.rotate(p.a);x.globalAlpha=Math.min(1,p.o+p.h*.6);x.lineWidth=3;
+if(p.t=='ring')for(let i=0;i<3;i++){x.strokeStyle=C[i];x.beginPath();x.arc(0,0,p.s*(1-i*.28),0,6.283);x.stroke()}
+else if(p.t=='stripe'){x.transform(1,0,-.36,1,0,0);for(let i=0;i<3;i++){x.fillStyle=C[i];x.fillRect(i*p.s*.4-p.s*.6,-p.s*.5,p.s*.28,p.s)}}
+else{x.fillStyle=C[p.c];x.font='900 '+p.s*1.2+'px monospace';x.textAlign='center';x.textBaseline='middle';x.fillText(p.t,0,0)}
+x.restore()}
+function tick(){x.clearRect(0,0,W,H);
+for(const p of ps){const py=((p.y-scrollY*p.s*.03)%H+H)%H,dx=p.x-m.x,dy=py-m.y,d=Math.hypot(dx,dy)||1,R=pop?280:150;p.h=0;
+if(d<R){const f=(R-d)/R;p.vx+=dx/d*f*(pop?2:.5);p.vy+=dy/d*f*(pop?2:.5);p.h=f}
+p.vx*=.96;p.vy*=.96;p.x=(p.x+p.bx+p.vx+W)%W;p.y+=p.by+p.vy;p.a+=p.va+p.h*.05;draw(p,py)}
+pop=0;if(!calm)requestAnimationFrame(tick)}
+addEventListener('resize',()=>{size();calm&&tick()});
+addEventListener('pointermove',e=>{m.x=e.clientX;m.y=e.clientY});
+addEventListener('pointerdown',e=>{m.x=e.clientX;m.y=e.clientY;pop=1});
+document.addEventListener('pointerleave',()=>m.x=m.y=-999);
+size();tick()})();
+// skill bars
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const k=e.target,c=k.querySelector('em'),L=+k.dataset.l,t0=performance.now();k.classList.add('on');io.unobserve(k);
+const s=t=>{const p=Math.min((t-t0)/1400,1);c.textContent=ar(Math.round(L*p))+'٪';p<1&&requestAnimationFrame(s)};s(t0)}),{threshold:.4});
+document.querySelectorAll('.skill').forEach(k=>io.observe(k));
+// card tilt (mouse only)
+if(!calm)document.querySelectorAll('[data-tilt]').forEach(c=>{
+c.addEventListener('pointermove',e=>{if(e.pointerType!='mouse')return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(800px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-6px)`});
+c.addEventListener('pointerleave',()=>c.style.transform='')});
+// empty links do nothing until you add yours
+document.querySelectorAll('a[href="#"]').forEach(a=>a.onclick=e=>e.preventDefault());
+</script>
+</body>
+</html>
